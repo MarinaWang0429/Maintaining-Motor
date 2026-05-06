@@ -1,0 +1,35 @@
+{
+  "name": "機車保養追蹤",
+  "short_name": "機車保養",
+  "description": "追蹤機車保養里程,自動提醒換機油、齒輪油等項目",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#5DCAA5",
+  "theme_color": "#378ADD",
+  "lang": "zh-TW",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "categories": ["utilities", "productivity"],
+  "shortcuts": [
+    {
+      "name": "更新里程",
+      "short_name": "更新",
+      "description": "快速更新目前里程數",
+      "url": "./index.html"
+    }
+  ]
+}
